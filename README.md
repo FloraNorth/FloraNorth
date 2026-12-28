@@ -1,24 +1,18 @@
-# Unique Commit for FloraNorth
+<!-- profile:generated -->
+# Hi, I'm FloraNorth
 
-Random data: yyyyyyyyyy
-Date: 2026-08-13
+Backend developer working mostly in FloraNorth.
 
-<!-- docs:contributing:00defbdd -->
-## Contributing
+### Projects
 
-Bug reports and documentation fixes are just as useful as new features.
+| Repository | Description | Language |
+|---|---|---|
+| [nextjs-playground](https://github.com/FloraNorth/nextjs-playground) | nextjs project | - |
 
-auto created at 2026-08-13T00:13:09+08:00
+<img src="https://github-readme-stats.vercel.app/api?username=FloraNorth&show_icons=true&hide_title=true&theme=dracula" height="150" />
 
-- Add a short note about the change in the description.
-- Keep pull requests small enough to review in one pass.
-<!-- /docs:contributing:00defbdd -->
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FloraNorth&layout=compact&theme=dracula" height="150" />
 
-<!-- docs:configuration:5f1603be -->
-## Configuration
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FloraNorth&theme=dracula" />
 
-Runtime settings are read from configuration files and environment variables.
-
-- Do not commit secrets, tokens or private keys.
-- Use different configuration per environment.
-<!-- /docs:configuration:5f1603be -->
+![Profile views](https://komarev.com/ghpvc/?username=FloraNorth&color=00ADD8)
